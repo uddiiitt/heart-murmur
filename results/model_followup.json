@@ -1,0 +1,52 @@
+{
+  "model": "Logistic regression",
+  "validation_average_precision": {
+    "Random forest (original)": 0.4648463490665644,
+    "Extra trees": 0.46422109317864113,
+    "Logistic regression": 0.5378138072628266
+  },
+  "validation_sensitivity_target": 0.8,
+  "threshold": 0.1144185442898602,
+  "validation_threshold": {
+    "detected": 28,
+    "present": 34,
+    "sensitivity": 0.8235294117647058,
+    "specificity": 0.5032258064516129,
+    "false_positives": 77
+  },
+  "test_threshold": {
+    "detected": 36,
+    "present": 41,
+    "sensitivity": 0.8780487804878049,
+    "specificity": 0.40268456375838924,
+    "false_positives": 89
+  },
+  "test_three_class": {
+    "accuracy": 0.6368421052631579,
+    "balanced_accuracy": 0.6006775067750677,
+    "macro_f1": 0.5571268088057343,
+    "weighted_accuracy": 0.6065989847715736,
+    "present_sensitivity": 0.5853658536585366,
+    "present_specificity": 0.825503355704698,
+    "present_auc": 0.7641185136683581,
+    "n": 190,
+    "confusion": [
+      [
+        24,
+        3,
+        14
+      ],
+      [
+        2,
+        11,
+        7
+      ],
+      [
+        24,
+        19,
+        86
+      ]
+    ]
+  },
+  "test_average_precision": 0.6032206910432848
+}

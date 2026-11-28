@@ -1,0 +1,11 @@
+# Sources and reuse
+
+- CirCor DigiScope v1.0.3, Oliveira et al. (2022), PhysioNet, https://doi.org/10.13026/tshs-mw03 . Dataset license: Open Data Commons Attribution (ODC-By), retained in data/LICENSE.txt. Original paper: Oliveira et al., The CirCor DigiScope Dataset: From Murmur Detection to Murmur Classification, DOI 10.1109/JBHI.2021.3137048. Please retain these citations when using data or results.
+- PhysioNet challenge: Reyna et al., Heart murmur detection from phonocardiogram recordings: The George B. Moody PhysioNet Challenge 2022, PLOS Digital Health (2023), DOI 10.1371/journal.pdig.0000324.
+- Official Python classifier https://github.com/physionetchallenges/python-classifier-2022 at 3480b7c40cee38d5a0a894404d530a59b44952d2, BSD-2-Clause. Unmodified team_code.py and helper_code.py imported for baseline reproduction. License retained in vendor/official-baseline/LICENSE. Official baseline includes demographics and basic waveform statistics, so it is not a direct audio-only architecture comparison.
+- Benjamin Walker et al., Dual Bayesian ResNet: A Deep Learning Approach to Heart Murmur Detection, Computing in Cardiology 49 (2022), https://cinc.org/archives/2022/pdf/CinC2022-355.pdf . Investigated source: https://github.com/Benjamin-Walker/heart-murmur-detection at 75bee95c4dc1975bf9652a9331172ca0d79054b5 (MIT). Not used for reported predictions. Code supports MPS but pushes full spectrogram tensors onto device; ResNet50 training is a larger memory/time commitment on this 8GB Mac.
+- SpectroHeart, https://github.com/ikwak2/SpectroHeart at bd6df82da3e3d51300c6b70e990642842bf937f7 (GPL-3.0). Investigated, not imported or adapted for model predictions. TensorFlow/Keras scripts contain absolute Linux paths, fourth-GPU selection and external intermediate feature assumptions. Source and its license are retained intact for inspection.
+
+The new pipeline uses log-spaced spectral band summaries and scikit-learn random forests. Do not describe its results as DBRes, SpectroHeart, a CNN, or official challenge leaderboard performance. The official hidden test set is not available here.
+
+Official evaluation reference: https://github.com/physionetchallenges/evaluation-2022 at e5540fbb50dde3bae243a433aeb1483471c0b29c (license retained). Tests compare the new weighted accuracy calculation with this unmodified evaluator on a nontrivial fixture.

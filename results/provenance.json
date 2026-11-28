@@ -1,0 +1,26 @@
+{
+  "python": "3.10.14 (main, Apr 22 2026, 00:31:41) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "source_sha256": {
+    "verify_metrics.py": "5fe38bbaa87a8dcbe52e9e7b105b8c8b1cf09c5cc8df2e84d04c5627de6f7cc7",
+    "full_cohort.py": "bf4f423aa249b907b42ce890b892d79862011fbd44236e85950d2d6a98229eaf",
+    "deploy_demo.py": "61b7b20027c5b17e8194054163f01c38cb4e987de539cc75a1447afd57c7f7c5",
+    "smoke_baseline.py": "e8634d22dbbdb82b7452f94bdcd8f26245b7d6af0b65228c150c88a86b9e4de4",
+    "download.py": "9e346beef7e6fc984975b49c9924533f798fb7c74b18656b86befe7af45a1a24",
+    "summarize.py": "1b39b84f97ea8ba1e78aa340f0d659edafba7ce750a6817c1afac311fd6b0c3e",
+    "uncertainty.py": "73f474b9abdd31c369d20892b014761a765a900d01805d5767d9c427f69081a9",
+    "validate.py": "304280982fc406bafd62fce49ea25adf5a329dde9a94af8ddcd146bd006a7ec6",
+    "pipeline.py": "b94dd527120e81172aed22e6eb032ce8b9fb4e9d96c82fbbf84d90a70b11cbfd",
+    "app.py": "608341d7a138ca711be6426738ea97a8ab80e825c1d4266f5de20ae01498669c",
+    "inference.py": "333a28dd7c1014b9f6a298c7e9d9fa03b51b6d8516e8d905deb39076b66efe37",
+    "improve_model.py": "5f7b453c8d800f191139988fc5f2581c42de28ebac8bdb3480e84a6a3ce45f6f",
+    "plot_results.py": "8937712894ce711c7b741002acf6d512d5c6d6ebba7893891a8ad5e9c5e69960"
+  },
+  "dataset_manifest_sha256": "9724d3f0fc2fb65edfa29fe22ea7a9f3aceda96d5fd94b649ff8e52b53b2e50c",
+  "source_commits": {
+    "official-evaluation": "e5540fbb50dde3bae243a433aeb1483471c0b29c",
+    "SpectroHeart": "bd6df82da3e3d51300c6b70e990642842bf937f7",
+    "official-baseline": "3480b7c40cee38d5a0a894404d530a59b44952d2",
+    "heart-murmur-detection": "75bee95c4dc1975bf9652a9331172ca0d79054b5"
+  }
+}

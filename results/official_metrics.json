@@ -1,0 +1,27 @@
+{
+  "accuracy": 0.7407407407407407,
+  "balanced_accuracy": 0.3461538461538462,
+  "macro_f1": 0.30784547988849065,
+  "weighted_accuracy": 0.3853211009174312,
+  "present_sensitivity": 0.038461538461538464,
+  "present_specificity": 1.0,
+  "present_auc": 0.627110694183865,
+  "n": 108,
+  "confusion": [
+    [
+      1,
+      0,
+      25
+    ],
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      79
+    ]
+  ]
+}

@@ -1,0 +1,51 @@
+.stApp {color:#202e30;background:#f8f8f3}
+[data-testid="stHeader"] {background:transparent}
+[data-testid="stDecoration"] {visibility:hidden}
+[data-testid="stMainBlockContainer"] {max-width:1320px;padding:3rem clamp(1rem,4vw,4rem) 2rem}
+.study-header,.plate-foot,.signal-legend,.signal-labels,.trace-name {display:flex;align-items:baseline;justify-content:space-between;gap:.65rem}
+.study-header {border-bottom:2px solid #253537;padding-bottom:.5rem}
+.study-header h1 {font:650 1.35rem/1.1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.055em;margin:0;padding:0}
+.study-header span,.plate-title,.plate-foot,.signal-labels,.trace-name,.signal-legend span,.duration-row {font:500 .7rem/1.45 Menlo,monospace}
+.study-header span,.plate-title,.trace-name {letter-spacing:.08em;text-transform:uppercase}
+[data-testid="stTabs"] [role="tablist"] {gap:1.8rem;border-bottom:1px solid #c8cfca;margin-bottom:.9rem}
+[data-testid="stTabs"] [role="tab"] {padding:0;min-height:40px}
+[data-testid="stTabs"] [role="tab"][aria-selected="true"] {box-shadow:inset 0 -3px #276563;color:#245d59}
+[data-baseweb="tab-highlight"] {display:none}
+[data-testid="stColumn"]:has(.atlas) {border-right:1px solid #c7cdc4;padding-right:1.5rem}
+[data-testid="stMarkdownContainer"] h3 {font:600 1.3rem/1.2 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.035em;padding:0 0 .3rem}
+h2.workspace-title {font:normal clamp(2.3rem,4vw,3.55rem)/1 Georgia,serif;letter-spacing:-.065em;padding:0;margin:0}
+.atlas {margin-top:.5rem;padding-top:1rem;border-top:1px solid #c7cdc4}
+.atlas svg {display:block;width:100%;max-height:220px;margin:.5rem 0}
+.plate-foot {border-block:1px solid #c7cdc4;padding:.45rem 0;font-size:.65rem}
+.torso,.ribs,.leader {fill:none;stroke-linecap:round}
+.torso {stroke:#667c76;stroke-width:1.7}
+.ribs {stroke:#c4cec5;stroke-width:1.2}
+.leader {stroke:#82928c}
+.atlas svg text {font:700 13px Menlo,monospace;fill:#354d49}
+.available circle {fill:#596f69;stroke:white}
+.missing circle {fill:#f8f8f3;stroke:#7e8b86}
+.selected circle {fill:#bf652c;stroke:#f4e3ba;stroke-width:3}
+.selected text {fill:#974219!important}
+.signal-panel {background:#111f23;color:#f8f8ec;padding:1.1rem 1.35rem .7rem;border-radius:4px}
+.signal-legend {border-bottom:1px solid #49605f;padding-bottom:.6rem;margin-bottom:.65rem}
+.signal-legend strong {font:550 1.35rem/1.2 "Helvetica Neue",Arial,sans-serif}
+.signal-labels,.trace-name,.signal-legend span {color:#b8ccbf}
+.trace-name {font-size:.65rem}
+.trace-name span {letter-spacing:0;text-transform:none}
+.signal-panel svg {display:block;width:100%;height:clamp(70px,9vw,120px);margin:.3rem 0 .65rem}
+.frequency-print {display:block;width:100%;height:clamp(68px,8vw,110px);image-rendering:pixelated;margin:.35rem 0}
+.waiting {padding:2rem}
+.st-key-classification,.comparison {border-top:2px solid #384e4a;padding-top:1rem}
+[data-testid="stBaseButton-primary"] {background:#255754;color:white;border-color:#255754;max-width:18rem}
+.result-empty {color:#55665e;margin:0}
+.duration-row {display:grid;grid-template-columns:4rem 1fr 4rem;align-items:center;gap:.7rem;margin:.5rem 0}
+.duration-row div {background:#e0e5de;height:.7rem}
+.duration-row i {display:block;background:#558375;height:100%}
+@media(max-width:760px){
+[data-testid="stMainBlockContainer"] {padding:3rem 1rem 1rem}
+[data-testid="stColumn"]:has(.atlas) {border:0;padding:0}
+.atlas svg {max-height:136px}
+[data-testid="stTabs"] [role="tablist"] {gap:.9rem}
+[data-testid="stTabs"] [role="tab"] p {font-size:.78rem}
+.trace-name span {font-size:.58rem}
+}

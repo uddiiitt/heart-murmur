@@ -1,0 +1,200 @@
+[
+  {
+    "study": "Full cohort",
+    "condition": "Random forest",
+    "accuracy": 0.7611464968152867,
+    "balanced_accuracy": 0.5307696399567825,
+    "macro_f1": 0.5510207936354266,
+    "weighted_accuracy": 0.5746934225195095,
+    "present_sensitivity": 0.37988826815642457,
+    "present_specificity": 0.9541284403669725,
+    "present_auc": 0.7619804213008047,
+    "n": 942,
+    "confusion": [
+      [
+        68,
+        10,
+        101
+      ],
+      [
+        2,
+        21,
+        45
+      ],
+      [
+        33,
+        34,
+        628
+      ]
+    ],
+    "present_n": 179,
+    "unknown_n": 68,
+    "absent_n": 695,
+    "present_average_precision": 0.5461148070703168
+  },
+  {
+    "study": "Full cohort",
+    "condition": "Logistic regression",
+    "accuracy": 0.6019108280254777,
+    "balanced_accuracy": 0.5608348680897542,
+    "macro_f1": 0.48687999634576756,
+    "weighted_accuracy": 0.5713489409141583,
+    "present_sensitivity": 0.5418994413407822,
+    "present_specificity": 0.7732634338138925,
+    "present_auc": 0.7327295225403985,
+    "n": 942,
+    "confusion": [
+      [
+        97,
+        26,
+        56
+      ],
+      [
+        11,
+        35,
+        22
+      ],
+      [
+        162,
+        98,
+        435
+      ]
+    ],
+    "present_n": 179,
+    "unknown_n": 68,
+    "absent_n": 695,
+    "present_average_precision": 0.5274345196923775
+  },
+  {
+    "study": "Matched recordings",
+    "condition": "Full",
+    "accuracy": 0.6048988285410011,
+    "balanced_accuracy": 0.5659620788503802,
+    "macro_f1": 0.49003450280704364,
+    "weighted_accuracy": 0.5730274202574147,
+    "present_sensitivity": 0.5393258426966292,
+    "present_specificity": 0.7779237844940867,
+    "present_auc": 0.7327289639593084,
+    "n": 939,
+    "confusion": [
+      [
+        96,
+        27,
+        55
+      ],
+      [
+        11,
+        36,
+        21
+      ],
+      [
+        158,
+        99,
+        436
+      ]
+    ],
+    "present_n": 178,
+    "unknown_n": 68,
+    "absent_n": 693,
+    "present_average_precision": 0.5165394085562619
+  },
+  {
+    "study": "Matched recordings",
+    "condition": "10",
+    "accuracy": 0.5867944621938233,
+    "balanced_accuracy": 0.5387095707650896,
+    "macro_f1": 0.46899932099508224,
+    "weighted_accuracy": 0.5567991046446559,
+    "present_sensitivity": 0.5337078651685393,
+    "present_specificity": 0.771353482260184,
+    "present_auc": 0.7288975180498752,
+    "n": 939,
+    "confusion": [
+      [
+        95,
+        23,
+        60
+      ],
+      [
+        16,
+        32,
+        20
+      ],
+      [
+        158,
+        111,
+        424
+      ]
+    ],
+    "present_n": 178,
+    "unknown_n": 68,
+    "absent_n": 693,
+    "present_average_precision": 0.4751890119194312
+  },
+  {
+    "study": "Matched recordings",
+    "condition": "5",
+    "accuracy": 0.5889243876464324,
+    "balanced_accuracy": 0.5429468575535991,
+    "macro_f1": 0.4740042892238776,
+    "weighted_accuracy": 0.5512031337437046,
+    "present_sensitivity": 0.5112359550561798,
+    "present_specificity": 0.7542706964520368,
+    "present_auc": 0.7014720429948766,
+    "n": 939,
+    "confusion": [
+      [
+        91,
+        28,
+        59
+      ],
+      [
+        10,
+        34,
+        24
+      ],
+      [
+        177,
+        88,
+        428
+      ]
+    ],
+    "present_n": 178,
+    "unknown_n": 68,
+    "absent_n": 693,
+    "present_average_precision": 0.4577411489793998
+  },
+  {
+    "study": "Matched recordings",
+    "condition": "3",
+    "accuracy": 0.577209797657082,
+    "balanced_accuracy": 0.5202179952675657,
+    "macro_f1": 0.45703445942680393,
+    "weighted_accuracy": 0.5349748181309457,
+    "present_sensitivity": 0.4943820224719101,
+    "present_specificity": 0.771353482260184,
+    "present_auc": 0.7104563776225842,
+    "n": 939,
+    "confusion": [
+      [
+        88,
+        21,
+        69
+      ],
+      [
+        12,
+        31,
+        25
+      ],
+      [
+        162,
+        108,
+        423
+      ]
+    ],
+    "present_n": 178,
+    "unknown_n": 68,
+    "absent_n": 693,
+    "present_average_precision": 0.4369506344016305
+  }
+]

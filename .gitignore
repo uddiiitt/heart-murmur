@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/training_data/
+data/*.joblib
+results/*_model/
+results/*.joblib
+results/official_smoke/
+.DS_Store
+
+# Downloaded dataset manifests and local run output
+/data/RECORDS
+/data/SHA256SUMS.txt
+/data/training_data.csv
+*.log
+.env
+.streamlit/secrets.toml
+/results/*_predictions.csv
+/results/audit_*.csv
+/results/eligibility.csv
+!/results/followup_model.joblib
