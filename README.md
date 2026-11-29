@@ -1,6 +1,10 @@
 # Heart Murmur Screening Research Project
 
 
+## Project presentation
+
+[Download the eight-slide showcase deck (.pptx)](docs/Heart_Murmur_Showcase.pptx) for the research question, audio processing, patient split, experiment results, and live demo walkthrough.
+
 ## Demo video
 
 [![Heart Murmur app showing a chest recording, waveform, and spectrogram](media/heart-murmur-demo.png)](media/heart-murmur-demo.webm)
