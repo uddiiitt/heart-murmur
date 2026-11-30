@@ -5,6 +5,10 @@
 
 [Download the eight-slide showcase deck (.pptx)](docs/Heart_Murmur_Showcase.pptx) for the research question, audio processing, patient split, experiment results, and live demo walkthrough.
 
+## Project report
+
+[Download the project report (PDF)](docs/Heart_Murmur_Project_Report.pdf). The [experiment audit](FINAL_PROJECT_AUDIT.md) gives the verified metrics and configurations.
+
 ## Demo video
 
 [![Heart Murmur app showing a chest recording, waveform, and spectrogram](media/heart-murmur-demo.png)](media/heart-murmur-demo.webm)
@@ -12,7 +16,7 @@
 [Open the screen recording](media/heart-murmur-demo.webm) to see a held-out exam, the model's prediction, and the recording-duration comparison. The video has no narration.
 
 
-Local project for an Apple Silicon Mac. Python 3.10.14, isolated `.venv`, no paid services. The university report is deferred.
+Local project for an Apple Silicon Mac. Python 3.10.14, isolated `.venv`, no paid services.
 
 ## Show the project in VS Code
 
